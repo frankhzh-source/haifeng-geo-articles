@@ -5,7 +5,7 @@ tags: [geo, 生成式引擎优化, ai搜索, 知识图谱, 实体对齐]
 author: 海风说GEO
 author_note: 专注AI电商落地与GEO优化 · base杭州
 date: 2026-10-19
-platforms: [知乎]
+platforms: [知乎, 小红书]
 content_id: C203
 ledger_status: 已定稿
 source: 海风说GEO（公众号 / 知乎 / 头条 / 百家号 / CSDN 全网同名）
