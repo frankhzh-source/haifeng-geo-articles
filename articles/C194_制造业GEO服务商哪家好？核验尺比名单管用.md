@@ -4,7 +4,8 @@ summary: "先交代身份：我自己就是做 GEO 的（海风说GEO，严格�
 tags: [geo, 生成式引擎优化, ai搜索, 服务商选型]
 author: 海风说GEO
 author_note: 专注AI电商落地与GEO优化 · base杭州
-platforms: []
+date: 2026-12-06
+platforms: [小红书]
 content_id: C194
 ledger_status: 已定稿
 source: 海风说GEO（公众号 / 知乎 / 头条 / 百家号 / CSDN 全网同名）
